@@ -1,0 +1,41 @@
+<script>
+    
+let balance = 20000;
+
+let choice = prompt("Choose option: 1.Withdraw 2.Deposit 3.Check Balance");
+
+if (choice == 1) {
+
+    let withdraw = Number(prompt("Enter withdraw amount:"));
+
+    if (withdraw > balance) {
+        console.log("Error: Insufficient Balance");
+    } else {
+        balance -= withdraw;
+        console.log("Withdraw Successful");
+        console.log("Remaining Balance: ₹" + balance);
+    }
+
+}
+
+else if (choice == 2) {
+
+    let deposit = Number(prompt("Enter deposit amount:"));
+
+    balance += deposit;
+
+    console.log("Deposit Successful");
+    console.log("Current Balance: ₹" + balance);
+
+}
+
+else if (choice == 3) {
+
+    console.log("Current Balance: ₹" + balance);
+
+}
+
+else {
+    console.log("Invalid Option");
+}
+</script>

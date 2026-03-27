@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>perfect number</title>
+</head>
+<body>
+   <script>
+    // JS program to check perfect number without using a function
+
+let number = parseInt(prompt("Enter the number")); // Change this to check a different number
+let sum = 0;
+
+// Find all proper divisors and add them
+for (let i = 1; i < number; i++) {
+  if (number % i === 0) {
+    sum += i;
+  }
+}
+
+// Check if sum equals the number
+if (sum === number) {
+  console.log(number + " is a perfect number.");
+} else {
+  console.log(number + " is not a perfect number.");
+}
+   </script> 
+</body>
+</html>

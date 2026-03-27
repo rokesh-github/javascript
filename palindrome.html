@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>palindrome</title>
+</head>
+<body>
+    <script>
+        let n = prompt("Enter number:");
+let temp = n;
+let rev = 0;
+
+while (n > 0) {
+    let rem = n % 10;
+    rev = rev * 10 + rem;
+    n = (n - rem) / 10;
+}
+
+if (temp == rev) {
+    console.log("Palindrome");
+} else {
+    console.log("Not Palindrome");
+}
+    </script>
+</body>
+</html>
+

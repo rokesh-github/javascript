@@ -1,0 +1,34 @@
+<script>
+let arra = [1,2,3,4,5]
+let arrb = [6,7,8,9,10]
+
+let arrc = []
+let i
+
+// merge arra
+for(i = 0; arra[i] !== undefined; i++){
+    arrc[i] = arra[i]
+}
+
+// merge arrb
+for(let j = 0; arrb[j] !== undefined; j++){
+    arrc[i] = arrb[j]
+    i++
+}
+
+// find prime numbers
+for(let k = 0; arrc[k] !== undefined; k++){
+    let num = arrc[k]
+    let count = 0
+
+    for(let d = 1; d <= num; d++){
+        if(num % d === 0){
+            count++
+        }
+    }
+
+    if(count === 2){
+        console.log(num)
+    }
+}
+</script>
